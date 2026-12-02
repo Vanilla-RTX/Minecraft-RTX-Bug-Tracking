@@ -100,7 +100,7 @@ In order to get the maximum number of bug fixes at once, use Vanilla RTX or Vani
 - [MCPE-151923](https://bugs.mojang.com/browse/MCPE/issues/MCPE-151923) - Frog spawn renders incorrectly with Ray Tracing on
 - [MCPE-167174](https://bugs.mojang.com/browse/MCPE/issues/MCPE-167174) - Decorated Pots can't use PBR textures (🟧Mojang won't fix this one)
 - [MCPE-136281](https://bugs.mojang.com/browse/MCPE/issues/MCPE-136281) - Maps and items placed in Glow Item Frames don't emit light with Ray Tracing on (🟨Mostly fixed by Supervanilla RTX)
-- [MCPE-155625](https://bugs.mojang.com/browse/MCPE/issues/MCPE-155625) - Darkness/Blindess effects don't function correctly with Ray Tracing (also fixed by BetterRTX)
+- [MCPE-155625](https://bugs.mojang.com/browse/MCPE/issues/MCPE-155625) - Darkness/Blindness effects don't function correctly with Ray Tracing (also fixed by BetterRTX)
 - [MCPE-132674](https://bugs.mojang.com/browse/MCPE/issues/MCPE-132674) - Specific water texture opacity prevents underwater volumetric fog from appearing (also fixed by BetterRTX)
 
 #### With no Mojira report
@@ -110,7 +110,7 @@ In order to get the maximum number of bug fixes at once, use Vanilla RTX or Vani
 - Mobs with glowing parts in vanilla Minecraft now glow the same way with Ray Tracing, the Creaking's and Copper Golem's eyes included (the emissive textures come with Vanilla RTX)
 - Blocks now show their PBR fully even when rendered as entities, for instance the block you hold now shows its PBR, a Glowstone inside a sulfur cube now lights up, your held blocks, items, and emissive parts of entities, can now light up properly
 - Nether portals and beacon cores now emit light into the world, instead of merely appearing emissive
-- Entity texture compositing/layering fails on certain entities like villagers
+- Entity texture compositing/layering issues on certain entities like villagers are partially fixed
 - Glass panes no longer have seams, and slabs, stairs, leaves or other blocks flush with glass no longer z-fight. Beacon cores and the inner cubes of slime and honey aren't inside out
 - A second glass body seen through glass no longer renders black, and water seen beyond glass is no longer nearly black
 - Volumetric fog no longer disappears through glass, and shows up in reflections like the surface of water and mirrors
@@ -160,7 +160,7 @@ These don't have a Mojira ticket to link, so they're just mentioned briefly here
 - Tropical fish patterns no longer fail to composite when the fish's base layer is transparent, which was making large parts of their fins invisible
 - Water in a cauldron no longer uses the wrong texture, which gave it a rough, non-water-like appearance
 - Jack o'Lanterns now emit light from all sides, matching their vanilla appearance and function more closely
-- Firework rockets no longer render completely black (tridents also fixed by Supervanilla RTX)
+- Firework rockets no longer render completely black
 - The Creaking's eyes stay visible even while the Creaking itself is invisible; its black texture issues are also resolved
 - Iron Golem texture crack rendering issues have been resolved
 - The Sulfur Cube's rendering issues with Ray Tracing have been resolved
