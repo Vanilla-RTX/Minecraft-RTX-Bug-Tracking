@@ -106,28 +106,26 @@ In order to get the maximum number of bug fixes at once, use Vanilla RTX or Vani
 #### With no Mojira report
 
 - Water renders inside boats
-- Fixed conduit wind missing (part of a larger UV-animation texture issue with ray tracing which remains unresolved, Supervanilla RTX resolves this with a hardcoded recreation of the effect)
-- Mobs with glowing parts in vanilla Minecraft now glow the same way with Ray Tracing, the Creaking's and Copper Golem's eyes included (the emissive textures come with Vanilla RTX)
-- Blocks now show their PBR fully even when rendered as entities, for instance the block you hold now shows its PBR, a Glowstone inside a sulfur cube now lights up, your held blocks, items, and emissive parts of entities, can now light up properly
-- Nether portals and beacon cores now emit light into the world, instead of merely appearing emissive
-- Entity texture compositing/layering issues on certain entities like villagers are partially fixed
-- Glass panes no longer have seams, and slabs, stairs, leaves or other blocks flush with glass no longer z-fight. Beacon cores and the inner cubes of slime and honey aren't inside out
-- A second glass body seen through glass no longer renders black, and water seen beyond glass is no longer nearly black
-- Volumetric fog no longer disappears through glass, and shows up in reflections like the surface of water and mirrors
-- Lily pads, frogspawn, big dripleaf, and sunflower heads now show the side facing you
+- The conduit's wind is missing (part of a larger UV-animation texture issue with ray tracing which remains unresolved, Supervanilla RTX works around this with a hardcoded recreation of the effect)
+- Mobs with glowing parts in vanilla Minecraft don't glow the same way with Ray Tracing, the Creaking's and Copper Golem's eyes included (the emissive textures come with Vanilla RTX)
+- Blocks don't fully show their PBR when rendered as entities, for instance held blocks lack their PBR and a Glowstone inside a sulfur cube doesn't light up; held blocks, items, and emissive parts of entities don't light up properly
+- Nether portals and beacon cores merely appear emissive, without emitting light into the world
+- Entity textures composite/layer incorrectly on certain entities like villagers (partially fixed)
+- Glass panes have seams, and slabs, stairs, leaves or other blocks flush with glass z-fight. Beacon cores and the inner cubes of slime and honey are inside out
+- A second glass body seen through glass renders black, and water seen beyond glass is nearly black
+- Volumetric fog disappears through glass, and doesn't show up in reflections like the surface of water and mirrors
+- Lily pads, frogspawn, big dripleaf, and sunflower heads don't show the side facing you
 - Shelves are darkened with ray tracing when rendered as an entity
-- The caps of iron and copper bars no longer z-fight with the block above or below
-- Half of screen turning black with superultrawide resolutions (such as 5120x1440) without upscaling.
-- Fixed Enchantment glint visual disparity between fancy, vibrant visuals, and RTX.
-- Faces seen from behind no longer show their normal map's relief inverted
-- Banner poles no longer take the cloth's dye
-- The appearance of enchanted items has been restored to look like fancy graphics
-- The End portal now features a parallax VFX instead of appearing just black
-- The End's sky is no longer black
-- The sky's gradient no longer shows a visible band at every row of the sky texture
-- Terrain seen behind the player through a mirror no longer ends in a hard cut where the game drops chunks
-- The screen no longer stays dark until the window is resized after a shader pass hits an invalid value
-- Surroundings can no longer stay orange for seconds after leaving lava with Ray Tracing on
+- The caps of iron and copper bars z-fight with the block above or below
+- Half of the screen turns black with superultrawide resolutions (such as 5120x1440) without upscaling
+- Faces seen from behind show their normal map's relief inverted
+- Banner poles take the cloth's dye
+- Enchanted items don't look like they do in Fancy graphics
+- The End portal appears just black (Supervanilla RTX gives it a parallax VFX)
+- The sky's gradient shows a visible band at every row of the sky texture
+- Terrain seen behind the player through a mirror ends in a hard cut where the game drops chunks
+- The screen stays dark until the window is resized after a shader pass hits an invalid value
+- Surroundings can stay orange for seconds after leaving lava with Ray Tracing on
 
 ### Fixed by Vanilla RTX
 
@@ -155,17 +153,17 @@ These are worked around by the Vanilla RTX resource packs, with or without Super
 
 These don't have a Mojira ticket to link, so they're just mentioned briefly here.
 
-- The Invisibility effect now properly hides the Spider, Cave Spider, Phantom, and Enderman models with Ray Tracing
-- Candles now have an emissive wick, since they lack a point light like other light sources do (1.21.80+ only)
-- Tropical fish patterns no longer fail to composite when the fish's base layer is transparent, which was making large parts of their fins invisible
-- Water in a cauldron no longer uses the wrong texture, which gave it a rough, non-water-like appearance
-- Jack o'Lanterns now emit light from all sides, matching their vanilla appearance and function more closely
-- Firework rockets no longer render completely black
-- The Creaking's eyes stay visible even while the Creaking itself is invisible; its black texture issues are also resolved
-- Iron Golem texture crack rendering issues have been resolved
-- The Sulfur Cube's rendering issues with Ray Tracing have been resolved
-- Entities and blocks with invisible or unintentionally rasterized parts - the Snow Golem's head, the Mooshroom's mushrooms, and blocks inside minecarts - are corrected (tracked as Vanilla RTX issue #28)
-- Every rasterized particle has been adjusted to blend in with the ray-traced world
+- The Invisibility effect doesn't properly hide the Spider, Cave Spider, Phantom, and Enderman models with Ray Tracing
+- Candles lack a point light unlike other light sources (Vanilla RTX gives them an emissive wick instead, 1.21.80+ only)
+- Tropical fish patterns fail to composite when the fish's base layer is transparent, making large parts of their fins invisible
+- Water in a cauldron uses the wrong texture, giving it a rough, non-water-like appearance
+- Jack o'Lanterns don't emit light from all sides, unlike their vanilla appearance and function
+- Firework rockets render completely black
+- The Creaking's eyes don't stay visible while the Creaking itself is invisible, and the Creaking has black texture issues
+- Iron Golem crack textures render incorrectly
+- The Sulfur Cube has rendering issues with Ray Tracing
+- Some entities and blocks have invisible or unintentionally rasterized parts, such as the Snow Golem's head, the Mooshroom's mushrooms, and blocks inside minecarts (tracked as Vanilla RTX issue #28)
+- Rasterized particles don't blend in with the ray-traced world
 
 ### Worked around by the Vanilla RTX App
 
