@@ -20,6 +20,7 @@ If a reported or known Minecraft RTX issue is missing from this list in particul
 These issues have been reported on Mojira, regardless of confirmation status, they remain unresolved. (Sorted based on severity, from highest to lowest).  
 You will need to login or create an account to be able to vote.
 
+- [MCPE-244706](https://bugs.mojang.com/browse/MCPE/issues/MCPE-244706) - Enabling DLSS significantly degrades performance and image quality with ray tracing
 - [MCPE-183773](https://bugs.mojang.com/browse/MCPE/issues/MCPE-183773) - Entity UV Animations do not work once RTX is enabled (🟨Worked around on a select few entities by Vanilla RTX + Supervanilla RTX)
 - [MCPE-241723](https://bugs.mojang.com/browse/MCPE/issues/MCPE-241723) - Animated flipbook textures no longer animate smoothly with ray tracing enabled
 - [MCPE-176104](https://bugs.mojang.com/browse/MCPE/issues/MCPE-176104) - Chunks stop updating and become stuck after toggling Ray Tracing
