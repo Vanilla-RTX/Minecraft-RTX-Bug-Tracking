@@ -20,7 +20,7 @@ If a reported or known Minecraft RTX issue is missing from this list in particul
 These issues have been reported on Mojira, regardless of confirmation status, they remain unresolved. (Sorted based on severity, from highest to lowest).  
 You will need to login or create an account to be able to vote.
 
-- [MCPE-183773](https://bugs.mojang.com/browse/MCPE/issues/MCPE-183773) - Entity UV Animations do not work once RTX is enabled.
+- [MCPE-183773](https://bugs.mojang.com/browse/MCPE/issues/MCPE-183773) - Entity UV Animations do not work once RTX is enabled (🟨Worked around on a select few entities by Vanilla RTX + Supervanilla RTX)
 - [MCPE-241723](https://bugs.mojang.com/browse/MCPE/issues/MCPE-241723) - Animated flipbook textures no longer animate smoothly with ray tracing enabled
 - [MCPE-176104](https://bugs.mojang.com/browse/MCPE/issues/MCPE-176104) - Chunks stop updating and become stuck after toggling Ray Tracing
 - [MCPE-145467](https://bugs.mojang.com/browse/MCPE/issues/MCPE-145467) - The Ray Tracing denoiser causes a major reduction in reflection, shadow and ambient occlusion quality
@@ -40,8 +40,7 @@ You will need to login or create an account to be able to vote.
 - [MCPE-137580](https://bugs.mojang.com/browse/MCPE/issues/MCPE-137580) - Lava and colored glass emit light inconsistently with RTX
 - [MCPE-118768](https://bugs.mojang.com/browse/MCPE/issues/MCPE-118768) - The Light Block does not function with RTX
 - [MCPE-115674](https://bugs.mojang.com/browse/MCPE/issues/MCPE-115674) - Dyeable items render as white with Ray Tracing enabled
-- [MCPE-119887](https://bugs.mojang.com/browse/MCPE/issues/MCPE-119887) - Entities on featured servers are completely black with Ray Tracing on
-- [MCPE-117722](https://bugs.mojang.com/browse/MCPE/issues/MCPE-117722) - Conduit PBR textures do not load
+- [MCPE-117722](https://bugs.mojang.com/browse/MCPE/issues/MCPE-117722) - Conduit PBR textures do not load (🟨Partially fixed by Supervanilla RTX, by allowing emissivity embedded in alpha)
 - [MCPE-219635](https://bugs.mojang.com/browse/MCPE/issues/MCPE-219635) - Marketplace packs override all other texture packs when used with Ray Tracing or Vibrant Visuals
 - [MCPE-181917](https://bugs.mojang.com/browse/MCPE/issues/MCPE-181917) - The world thumbnail shows the player's hand and held items when Ray Tracing is enabled
 - [MCPE-104310](https://bugs.mojang.com/browse/MCPE/issues/MCPE-104310) - The sky occasionally becomes multicoloured with Ray Tracing on (Mojang could not reproduce, but reports continue)
@@ -81,7 +80,7 @@ In order to get the maximum number of bug fixes at once, use Vanilla RTX or Vani
 - [MCPE-194207](https://bugs.mojang.com/browse/MCPE/issues/MCPE-194207) - Placing or breaking blocks causes surrounding blocks to flicker with Ray Tracing enabled
 - [MCPE-227510](https://bugs.mojang.com/browse/MCPE/issues/MCPE-227510) - The block destruction (breaking) animated texture overlay appears glitchy with Ray Tracing
 - [MCPE-240950](https://bugs.mojang.com/browse/MCPE/issues/MCPE-240950) - Flipbook textures' heightmaps do not render correctly in ray-traced graphics mode
-- [MCPE-230978](https://bugs.mojang.com/browse/MCPE/issues/MCPE-230978) - Redstone torches always render their alpha channel at full opacity with ray tracing
+- [MCPE-119887](https://bugs.mojang.com/browse/MCPE/issues/MCPE-119887) - Entities on featured servers are completely black with Ray Tracing on
 - [MCPE-128708](https://bugs.mojang.com/browse/MCPE/issues/MCPE-128708) - Glass has reflections on the bottom of blocks and panes with RTX
 - [MCPE-137654](https://bugs.mojang.com/browse/MCPE/issues/MCPE-137654) - Ray Traced shadows have flickering edges
 - [MCPE-136109](https://bugs.mojang.com/browse/MCPE/issues/MCPE-136109) - The irradiance cache resets at sunset too jarring
@@ -100,16 +99,18 @@ In order to get the maximum number of bug fixes at once, use Vanilla RTX or Vani
 - [MCPE-69351](https://bugs.mojang.com/browse/MCPE/issues/MCPE-69351) - Hand and held items become disjointed from the body at high FOV with RTX enabled
 - [MCPE-151923](https://bugs.mojang.com/browse/MCPE/issues/MCPE-151923) - Frog spawn renders incorrectly with Ray Tracing on
 - [MCPE-167174](https://bugs.mojang.com/browse/MCPE/issues/MCPE-167174) - Decorated Pots can't use PBR textures (🟧Mojang won't fix this one)
-- [MCPE-136281](https://bugs.mojang.com/browse/MCPE/issues/MCPE-136281) - Maps and items placed in Glow Item Frames don't emit light with Ray Tracing on (🟨Partially fixed by Supervanilla RTX)
-- [MCPE-155625](https://bugs.mojang.com/browse/MCPE/issues/MCPE-155625) - Darkness/Blindess effects don't function correctly with Ray Tracing (🟨Fixed by BetterRTX as well)
-- [MCPE-132674](https://bugs.mojang.com/browse/MCPE/issues/MCPE-132674) - Specific water texture opacity prevents underwater volumetric fog from appearing (🟨Fixed by BetterRTX as well)
+- [MCPE-136281](https://bugs.mojang.com/browse/MCPE/issues/MCPE-136281) - Maps and items placed in Glow Item Frames don't emit light with Ray Tracing on (🟨Mostly fixed by Supervanilla RTX)
+- [MCPE-155625](https://bugs.mojang.com/browse/MCPE/issues/MCPE-155625) - Darkness/Blindess effects don't function correctly with Ray Tracing (also fixed by BetterRTX)
+- [MCPE-132674](https://bugs.mojang.com/browse/MCPE/issues/MCPE-132674) - Specific water texture opacity prevents underwater volumetric fog from appearing (also fixed by BetterRTX)
 
 #### With no Mojira report
 
 - Water renders inside boats
+- Fixed conduit wind missing (part of a larger UV-animation texture issue with ray tracing which remains unresolved, Supervanilla RTX resolves this with a hardcoded recreation of the effect)
 - Mobs with glowing parts in vanilla Minecraft now glow the same way with Ray Tracing, the Creaking's and Copper Golem's eyes included (the emissive textures come with Vanilla RTX)
 - Blocks now show their PBR fully even when rendered as entities, for instance the block you hold now shows its PBR, a Glowstone inside a sulfur cube now lights up, your held blocks, items, and emissive parts of entities, can now light up properly
 - Nether portals and beacon cores now emit light into the world, instead of merely appearing emissive
+- Entity texture compositing/layering fails on certain entities like villagers
 - Glass panes no longer have seams, and slabs, stairs, leaves or other blocks flush with glass no longer z-fight. Beacon cores and the inner cubes of slime and honey aren't inside out
 - A second glass body seen through glass no longer renders black, and water seen beyond glass is no longer nearly black
 - Volumetric fog no longer disappears through glass, and shows up in reflections like the surface of water and mirrors
@@ -121,13 +122,12 @@ In order to get the maximum number of bug fixes at once, use Vanilla RTX or Vani
 - Faces seen from behind no longer show their normal map's relief inverted
 - Banner poles no longer take the cloth's dye
 - The appearance of enchanted items has been restored to look like fancy graphics
-- The End portal now features a new VFX instead of appearing black
+- The End portal now features a parallax VFX instead of appearing just black
 - The End's sky is no longer black
 - The sky's gradient no longer shows a visible band at every row of the sky texture
 - Terrain seen behind the player through a mirror no longer ends in a hard cut where the game drops chunks
 - The screen no longer stays dark until the window is resized after a shader pass hits an invalid value
 - Surroundings can no longer stay orange for seconds after leaving lava with Ray Tracing on
-- Players' skins no longer render black on some servers
 
 ### Fixed by Vanilla RTX
 
@@ -137,7 +137,7 @@ These are worked around by the Vanilla RTX resource packs, with or without Super
 - [MCPE-183631](https://bugs.mojang.com/browse/MCPE/issues/MCPE-183631) - The Breeze's wind texture doesn't animate with Ray Tracing, appearing completely black instead
 - [MCPE-141530](https://bugs.mojang.com/browse/MCPE/issues/MCPE-141530) - Wither visuals don't function properly with Ray Tracing
 - [MCPE-157438](https://bugs.mojang.com/browse/MCPE/issues/MCPE-157438) - The Warden renders incorrectly with Ray Tracing
-- [MCPE-111414](https://bugs.mojang.com/browse/MCPE/issues/MCPE-111414) - Villagers are displayed differently with RTX
+- [MCPE-111414](https://bugs.mojang.com/browse/MCPE/issues/MCPE-111414) - Villagers are displayed differently with RTX (Also partially fixed by Supervanilla RTX universally)
 - [MCPE-121412](https://bugs.mojang.com/browse/MCPE/issues/MCPE-121412) - Doors appear darkened with Ray Tracing on (also fixed by Supervanilla RTX)
 - [MCPE-189266](https://bugs.mojang.com/browse/MCPE/issues/MCPE-189266) - Cross-shaped blocks, foliage and crops have widespread rendering errors with Ray Tracing (also fixed by Supervanilla RTX)
 - [MCPE-166159](https://bugs.mojang.com/browse/MCPE/issues/MCPE-166159) - Chiseled Bookshelves don't render properly in RTX
@@ -178,6 +178,7 @@ These don't have a Mojira ticket to link, so they're just mentioned briefly here
 
 These issues should no longer happen in the most recent versions of Minecraft, but there is always a chance they might return if Mojang runs out of ideas to add bugs.
 
+- [MCPE-230978](https://bugs.mojang.com/browse/MCPE/issues/MCPE-230978) - Redstone torches always render their alpha channel at full opacity with ray tracing
 - [MCPE-162107](https://bugs.mojang.com/browse/MCPE/issues/MCPE-162107) - Loading an RTX resource pack crashed the game (fixed in Preview 1.19.70.26)
 - [MCPE-152645](https://bugs.mojang.com/browse/MCPE/issues/MCPE-152645) - The engine switched to DX11 after quitting a world with RTX on, disabling DXR (fixed in Hotfix 1.18.31)
 - [MCPE-161517](https://bugs.mojang.com/browse/MCPE/issues/MCPE-161517) - RTX GPUs had worse performance than GTX GPUs (fixed in Release 1.19.80)
