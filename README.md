@@ -67,6 +67,7 @@ Mojang has been made aware of these issues and has explicitly decided they will 
 - [MCPE-119904](https://bugs.mojang.com/browse/MCPE/issues/MCPE-119904) - Chunk culling causes light leaks underground in caves with Ray Tracing on
 - [MCPE-159164](https://bugs.mojang.com/browse/MCPE/issues/MCPE-159164) - Barriers and Light Blocks on chunk borders are darkened with Ray Tracing
 - [MCPE-168015](https://bugs.mojang.com/browse/MCPE/issues/MCPE-168015) - A chunk renders strangely when using the end_portal blockshape with Ray Tracing
+- [MCPE-167174](https://bugs.mojang.com/browse/MCPE/issues/MCPE-167174) - Decorated Pots can't use PBR textures
 
 
 ## 🟨 Worked Around
@@ -93,13 +94,14 @@ In order to get the maximum number of bug fixes at once, use Vanilla RTX or Vani
 - [MCPE-159473](https://bugs.mojang.com/browse/MCPE/issues/MCPE-159473) - Some areas of the world render incorrectly with Ray Tracing when Render Clouds is on
 - [MCPE-159474](https://bugs.mojang.com/browse/MCPE/issues/MCPE-159474) - Clouds experience render errors and jitter with Ray Tracing
 - [MCPE-121746](https://bugs.mojang.com/browse/MCPE/issues/MCPE-121746) - Cave vines render incorrectly with Ray Tracing on
+- [MCPE-167161](https://bugs.mojang.com/browse/MCPE/issues/MCPE-167161) - Decorated Pots have Z-fighting issues with Ray Tracing
+- [MCPE-121412](https://bugs.mojang.com/browse/MCPE/issues/MCPE-121412) - Doors appear darkened with Ray Tracing on
 - [MCPE-120037](https://bugs.mojang.com/browse/MCPE/issues/MCPE-120037) - Placed maps have a rendering issue with Ray Tracing
 - [MCPE-132570](https://bugs.mojang.com/browse/MCPE/issues/MCPE-132570) - Odd dots appear on clouds when seen through glass or water with Ray Tracing on
 - [MCPE-158951](https://bugs.mojang.com/browse/MCPE/issues/MCPE-158951) - Blocks are not transparent in spectator mode with Ray Tracing (also fixed by BetterRTX)
 - [MCPE-157198](https://bugs.mojang.com/browse/MCPE/issues/MCPE-157198) - Hand position becomes incorrect at small window sizes with Ray Tracing
 - [MCPE-69351](https://bugs.mojang.com/browse/MCPE/issues/MCPE-69351) - Hand and held items become disjointed from the body at high FOV with RTX enabled
 - [MCPE-151923](https://bugs.mojang.com/browse/MCPE/issues/MCPE-151923) - Frog spawn renders incorrectly with Ray Tracing on
-- [MCPE-167174](https://bugs.mojang.com/browse/MCPE/issues/MCPE-167174) - Decorated Pots can't use PBR textures (🟧Mojang won't fix this one)
 - [MCPE-136281](https://bugs.mojang.com/browse/MCPE/issues/MCPE-136281) - Maps and items placed in Glow Item Frames don't emit light with Ray Tracing on (🟨Mostly fixed by Supervanilla RTX)
 - [MCPE-155625](https://bugs.mojang.com/browse/MCPE/issues/MCPE-155625) - Darkness/Blindness effects don't function correctly with Ray Tracing (also fixed by BetterRTX)
 - [MCPE-132674](https://bugs.mojang.com/browse/MCPE/issues/MCPE-132674) - Specific water texture opacity prevents underwater volumetric fog from appearing (also fixed by BetterRTX)
@@ -137,11 +139,8 @@ These are worked around by the Vanilla RTX resource packs, with or without Super
 - [MCPE-141530](https://bugs.mojang.com/browse/MCPE/issues/MCPE-141530) - Wither visuals don't function properly with Ray Tracing
 - [MCPE-157438](https://bugs.mojang.com/browse/MCPE/issues/MCPE-157438) - The Warden renders incorrectly with Ray Tracing
 - [MCPE-111414](https://bugs.mojang.com/browse/MCPE/issues/MCPE-111414) - Villagers are displayed differently with RTX (Also partially fixed by Supervanilla RTX universally)
-- [MCPE-121412](https://bugs.mojang.com/browse/MCPE/issues/MCPE-121412) - Doors appear darkened with Ray Tracing on (also fixed by Supervanilla RTX)
-- [MCPE-189266](https://bugs.mojang.com/browse/MCPE/issues/MCPE-189266) - Cross-shaped blocks, foliage and crops have widespread rendering errors with Ray Tracing (also fixed by Supervanilla RTX)
+- [MCPE-189266](https://bugs.mojang.com/browse/MCPE/issues/MCPE-189266) - Cross-shaped blocks, foliage and crops have widespread rendering errors with Ray Tracing (also fixed universally by Supervanilla RTX)
 - [MCPE-166159](https://bugs.mojang.com/browse/MCPE/issues/MCPE-166159) - Chiseled Bookshelves don't render properly in RTX
-- [MCPE-167161](https://bugs.mojang.com/browse/MCPE/issues/MCPE-167161) - Decorated Pots have Z-fighting issues with Ray Tracing (also fixed by Supervanilla RTX)
-- [MCPE-168100](https://bugs.mojang.com/browse/MCPE/issues/MCPE-168100) - The newer Decorated Pot model still renders incorrectly with Ray Tracing (also fixed by Supervanilla RTX)
 - [MCPE-227815](https://bugs.mojang.com/browse/MCPE/issues/MCPE-227815) - Tamed cats' shadows don't render except for their collar with Ray Tracing enabled
 - [MCPE-180359](https://bugs.mojang.com/browse/MCPE/issues/MCPE-180359) - The Soul Torch does not have a point light in ray-traced graphics mode
 - [MCPE-183629](https://bugs.mojang.com/browse/MCPE/issues/MCPE-183629) - The XP orb's broken UV animation makes it always appear small
