@@ -21,7 +21,7 @@ These issues have been reported on Mojira, regardless of confirmation status, th
 You will need to login or create an account to be able to vote.
 
 - [MCPE-244706](https://bugs.mojang.com/browse/MCPE/issues/MCPE-244706) - Enabling DLSS significantly degrades performance and image quality with ray tracing
-- [MCPE-183773](https://bugs.mojang.com/browse/MCPE/issues/MCPE-183773) - Entity UV Animations do not work once RTX is enabled (🟨Worked around on a select few entities by Vanilla RTX + Supervanilla RTX)
+- [MCPE-183773](https://bugs.mojang.com/browse/MCPE/issues/MCPE-183773) - Entity UV Animations do not work once RTX is enabled (🟨Worked around for select entities by Vanilla RTX + Supervanilla RTX)
 - [MCPE-241723](https://bugs.mojang.com/browse/MCPE/issues/MCPE-241723) - Animated flipbook textures no longer animate smoothly with ray tracing enabled
 - [MCPE-176104](https://bugs.mojang.com/browse/MCPE/issues/MCPE-176104) - Chunks stop updating and become stuck after toggling Ray Tracing
 - [MCPE-145467](https://bugs.mojang.com/browse/MCPE/issues/MCPE-145467) - The Ray Tracing denoiser causes a major reduction in reflection, shadow and ambient occlusion quality
@@ -102,13 +102,14 @@ In order to get the maximum number of bug fixes at once, use Vanilla RTX or Vani
 - [MCPE-157198](https://bugs.mojang.com/browse/MCPE/issues/MCPE-157198) - Hand position becomes incorrect at small window sizes with Ray Tracing
 - [MCPE-69351](https://bugs.mojang.com/browse/MCPE/issues/MCPE-69351) - Hand and held items become disjointed from the body at high FOV with RTX enabled
 - [MCPE-151923](https://bugs.mojang.com/browse/MCPE/issues/MCPE-151923) - Frog spawn renders incorrectly with Ray Tracing on
-- [MCPE-136281](https://bugs.mojang.com/browse/MCPE/issues/MCPE-136281) - Maps and items placed in Glow Item Frames don't emit light with Ray Tracing on (🟨Mostly fixed by Supervanilla RTX)
+- [MCPE-136281](https://bugs.mojang.com/browse/MCPE/issues/MCPE-136281) - Maps and items placed in Glow Item Frames don't emit light with Ray Tracing on
 - [MCPE-155625](https://bugs.mojang.com/browse/MCPE/issues/MCPE-155625) - Darkness/Blindness effects don't function correctly with Ray Tracing (also fixed by BetterRTX)
 - [MCPE-132674](https://bugs.mojang.com/browse/MCPE/issues/MCPE-132674) - Specific water texture opacity prevents underwater volumetric fog from appearing (also fixed by BetterRTX)
+- [MCPE-227815](https://bugs.mojang.com/browse/MCPE/issues/MCPE-227815) - Tamed cats' shadows don't render except for their collar with Ray Tracing enabled
 
 #### With no Mojira report
 
-- Water renders inside boats
+- Water renders inside boats with ray tracing enabled
 - The conduit's wind is missing (part of a larger UV-animation texture issue with ray tracing which remains unresolved, Supervanilla RTX works around this with a hardcoded recreation of the effect)
 - Mobs with glowing parts in vanilla Minecraft don't glow the same way with Ray Tracing, the Creaking's and Copper Golem's eyes included (the emissive textures come with Vanilla RTX)
 - Blocks don't fully show their PBR when rendered as entities, for instance held blocks lack their PBR and a Glowstone inside a sulfur cube doesn't light up; held blocks, items, and emissive parts of entities don't light up properly
@@ -129,6 +130,7 @@ In order to get the maximum number of bug fixes at once, use Vanilla RTX or Vani
 - Terrain seen behind the player through a mirror ends in a hard cut where the game drops chunks
 - The screen stays dark until the window is resized after a shader pass hits an invalid value
 - Surroundings can stay orange for seconds after leaving lava with Ray Tracing on
+- Stars do not appear in reflections or follow refractions and become invisible if viewed from underwater
 
 ### Fixed by Vanilla RTX
 
@@ -141,7 +143,6 @@ These are worked around by the Vanilla RTX resource packs, with or without Super
 - [MCPE-111414](https://bugs.mojang.com/browse/MCPE/issues/MCPE-111414) - Villagers are displayed differently with RTX (Also partially fixed by Supervanilla RTX universally)
 - [MCPE-189266](https://bugs.mojang.com/browse/MCPE/issues/MCPE-189266) - Cross-shaped blocks, foliage and crops have widespread rendering errors with Ray Tracing (also fixed universally by Supervanilla RTX)
 - [MCPE-166159](https://bugs.mojang.com/browse/MCPE/issues/MCPE-166159) - Chiseled Bookshelves don't render properly in RTX
-- [MCPE-227815](https://bugs.mojang.com/browse/MCPE/issues/MCPE-227815) - Tamed cats' shadows don't render except for their collar with Ray Tracing enabled
 - [MCPE-180359](https://bugs.mojang.com/browse/MCPE/issues/MCPE-180359) - The Soul Torch does not have a point light in ray-traced graphics mode
 - [MCPE-183629](https://bugs.mojang.com/browse/MCPE/issues/MCPE-183629) - The XP orb's broken UV animation makes it always appear small
 - [MCPE-227676](https://bugs.mojang.com/browse/MCPE/issues/MCPE-227676) - The Copper Golem is missing its eyes
@@ -150,8 +151,6 @@ These are worked around by the Vanilla RTX resource packs, with or without Super
 - [MCPE-238815](https://bugs.mojang.com/browse/MCPE/issues/MCPE-238815) - Sulfur Cube has transparency issues when in water. (also fixed by Supervanilla RTX)
 
 #### With no Mojira report
-
-These don't have a Mojira ticket to link, so they're just mentioned briefly here.
 
 - The Invisibility effect doesn't properly hide the Spider, Cave Spider, Phantom, and Enderman models with Ray Tracing
 - Candles lack a point light unlike other light sources (Vanilla RTX gives them an emissive wick instead, 1.21.80+ only)
