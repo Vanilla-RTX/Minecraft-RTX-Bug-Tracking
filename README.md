@@ -24,6 +24,7 @@ You will need to login or create an account to be able to vote.
 - [MCPE-183773](https://bugs.mojang.com/browse/MCPE/issues/MCPE-183773) - Entity UV Animations do not work once RTX is enabled (🟨Worked around for select entities by Vanilla RTX + Supervanilla RTX)
 - [MCPE-241723](https://bugs.mojang.com/browse/MCPE/issues/MCPE-241723) - Animated flipbook textures no longer animate smoothly with ray tracing enabled
 - [MCPE-176104](https://bugs.mojang.com/browse/MCPE/issues/MCPE-176104) - Chunks stop updating and become stuck after toggling Ray Tracing
+- [MCPE-194207](https://bugs.mojang.com/browse/MCPE/issues/MCPE-194207) - Placing or breaking blocks causes surrounding blocks to flicker with Ray Tracing enabled
 - [MCPE-145467](https://bugs.mojang.com/browse/MCPE/issues/MCPE-145467) - The Ray Tracing denoiser causes a major reduction in reflection, shadow and ambient occlusion quality
 - [MCPE-227473](https://bugs.mojang.com/browse/MCPE/issues/MCPE-227473) - Underwater torch lacks point light (Education Edition)
 - [MCPE-105261](https://bugs.mojang.com/browse/MCPE/issues/MCPE-105261) - Ray Tracing experiences render errors in certain scenes and conditions
@@ -32,7 +33,6 @@ You will need to login or create an account to be able to vote.
 - [MCPE-119941](https://bugs.mojang.com/browse/MCPE/issues/MCPE-119941) - Transparent parts of an entity's texture stop particles from rendering behind them
 - [MCPE-111406](https://bugs.mojang.com/browse/MCPE/issues/MCPE-111406) - Chests are culled when off screen with Ray Tracing on
 - [MCPE-110757](https://bugs.mojang.com/browse/MCPE/issues/MCPE-110757) - Entities are culled when off screen with Ray Tracing on
-- [MCPE-127107](https://bugs.mojang.com/browse/MCPE/issues/MCPE-127107) - Glass and glass panes render incorrectly underwater
 - [MCPE-153963](https://bugs.mojang.com/browse/MCPE/issues/MCPE-153963) - Ray Traced entities shimmer during movement when DLSS is enabled
 - [MCPE-122733](https://bugs.mojang.com/browse/MCPE/issues/MCPE-122733) - Toggling Ray Tracing is much slower than it should be
 - [MCPE-147520](https://bugs.mojang.com/browse/MCPE/issues/MCPE-147520) - The irradiance cache causes frosted leaves to emit light
@@ -79,7 +79,6 @@ In order to get the maximum number of bug fixes at once, use Vanilla RTX or Vani
 
 [Supervanilla RTX](https://vanillartx.net/supervanilla-rtx) is a shader mod for Minecraft RTX, installed through the [Vanilla RTX App](https://vanillartx.net/app). It fixes these in the ray tracing shaders themselves. A few of them rely on the resource pack providing the right textures; Vanilla RTX does, and the [creator docs](https://vanillartx.net/supervanilla-rtx-docs) explain how for other packs.
 
-- [MCPE-194207](https://bugs.mojang.com/browse/MCPE/issues/MCPE-194207) - Placing or breaking blocks causes surrounding blocks to flicker with Ray Tracing enabled
 - [MCPE-227510](https://bugs.mojang.com/browse/MCPE/issues/MCPE-227510) - The block destruction (breaking) animated texture overlay appears glitchy with Ray Tracing
 - [MCPE-240950](https://bugs.mojang.com/browse/MCPE/issues/MCPE-240950) - Flipbook textures' heightmaps do not render correctly in ray-traced graphics mode
 - [MCPE-119887](https://bugs.mojang.com/browse/MCPE/issues/MCPE-119887) - Entities on featured servers are completely black with Ray Tracing on
@@ -105,7 +104,9 @@ In order to get the maximum number of bug fixes at once, use Vanilla RTX or Vani
 - [MCPE-136281](https://bugs.mojang.com/browse/MCPE/issues/MCPE-136281) - Maps and items placed in Glow Item Frames don't emit light with Ray Tracing on
 - [MCPE-155625](https://bugs.mojang.com/browse/MCPE/issues/MCPE-155625) - Darkness/Blindness effects don't function correctly with Ray Tracing (also fixed by BetterRTX)
 - [MCPE-132674](https://bugs.mojang.com/browse/MCPE/issues/MCPE-132674) - Specific water texture opacity prevents underwater volumetric fog from appearing (also fixed by BetterRTX)
-- [MCPE-227815](https://bugs.mojang.com/browse/MCPE/issues/MCPE-227815) - Tamed cats' shadows don't render except for their collar with Ray Tracing enabled
+- [MCPE-227815](https://bugs.mojang.com/browse/MCPE/issues/MCPE-227815) - Tamed cats' shadows don't render except for their collar with Ray Tracing enabled (also fixed by Vanilla RTX)
+- [MCPE-127107](https://bugs.mojang.com/browse/MCPE/issues/MCPE-127107) - Glass and glass panes render incorrectly underwater
+- [MCPE-138222](https://bugs.mojang.com/browse/MCPE/issues/MCPE-138222) - The sky directly above the player is darker with Ray Tracing
 
 #### With no Mojira report
 
@@ -131,6 +132,11 @@ In order to get the maximum number of bug fixes at once, use Vanilla RTX or Vani
 - The screen stays dark until the window is resized after a shader pass hits an invalid value
 - Surroundings can stay orange for seconds after leaving lava with Ray Tracing on
 - Stars do not appear in reflections or follow refractions and become invisible if viewed from underwater
+- Water, caustics and other moving effects unique to ray tracing keep moving while the game is paused
+- Tinted Glass lets light through like any other glass (the resource pack's Tinted Glass texture needs a specific color for this, Vanilla RTX has it)
+- Torches and lanterns, and lots of emissive surfaces cause severe shimmering in complex worlds with lots of them with glass and water involved, severity scales with resolution
+- Water seen from air, does not show its fog or light shafts
+- Fog, haze and light shafts of the world above disappear when seen from underwater
 
 ### Fixed by Vanilla RTX
 
@@ -169,7 +175,6 @@ These are worked around by the Vanilla RTX resource packs, with or without Super
 - [MCPE-191513](https://bugs.mojang.com/browse/MCPE/issues/MCPE-191513) - Ray Tracing can no longer be enabled from the main menu, only from within a loaded world (worked around by the Vanilla RTX App)
 - [MCPE-152158](https://bugs.mojang.com/browse/MCPE/issues/MCPE-152158) - PBR textures don't load properly, leaving every block shiny, when Ray Tracing is enabled right after a fresh game launch (worked around by the Vanilla RTX App)
 - [MCPE-121850](https://bugs.mojang.com/browse/MCPE/issues/MCPE-121850) - Ray Tracing suffers severe performance starvation when the game's VSync is enabled (worked around by the Vanilla RTX App)
-- [MCPE-138222](https://bugs.mojang.com/browse/MCPE/issues/MCPE-138222) - The sky directly above the player is darker with Ray Tracing (🟨Fixed with a custom LUT preset from [the app](https://github.com/vanilla-rtx/Vanilla-RTX-App/))
 
 ## 🟩 Resolved
 
